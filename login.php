@@ -25,9 +25,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <head>
     <meta charset="UTF-8">
     <title>登入 - 航線最佳化研究系統</title>
-<head>
-    <meta charset="UTF-8">
-    <title>登入 - 航線最佳化研究系統</title>
     <style>
         body {
             font-family: "Microsoft JhengHei", Arial, sans-serif;
@@ -67,9 +64,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         .error { color: #dc3545; margin-bottom: 15px; text-align: center; }
     </style>
 </head>
-</head>
 <body>
-<div class="container login-box">
+<div class="container">
     <h2>AI 航線最佳化研究系統</h2>
     <?php if ($error): ?>
         <p class="error"><?= htmlspecialchars($error) ?></p>
@@ -83,7 +79,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <label>密碼</label>
             <input type="password" name="password" required placeholder="請輸入 password">
         </div>
-        <button type="submit" class="btn btn-primary" style="width:100%;">登入系統</button>
+        <button type="submit" class="btn-primary">登入系統</button>
     </form>
 </div>
 </body>
