@@ -1,8 +1,4 @@
 <?php
-ini_set('display_errors', 1);
-ini_set('display_startup_errors', 1);
-error_reporting(E_ALL);
-
 require 'config.php';
 checkLogin();
 
@@ -57,20 +53,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             border-radius: 6px;
             box-shadow: 0 2px 6px rgba(0,0,0,0.1);
         }
-        h2 {
-            margin-top: 0;
-            color: #0b4f6c;
-        }
-        .form-group {
-            margin-bottom: 15px;
-        }
-        label {
-            display: block;
-            margin-bottom: 5px;
-            font-weight: bold;
-        }
-        input[type="text"],
-        input[type="number"] {
+        h2 { margin-top: 0; color: #0b4f6c; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input[type="text"], input[type="number"] {
             width: 100%;
             padding: 8px;
             box-sizing: border-box;
@@ -93,7 +79,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </style>
 </head>
 <body>
-<div class="container" style="max-width: 550px;">
+<div class="container">
     <h2>修改航線模擬紀錄</h2>
     <form method="POST">
         <div class="form-group"><label>航線編號</label><input type="text" name="route_code" value="<?= htmlspecialchars($record['route_code']) ?>" required></div>
