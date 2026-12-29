@@ -1,8 +1,10 @@
 <?php
+// 開啟錯誤顯示，避免出錯時只看到白畫面
 ini_set('display_errors', 1);
 ini_set('display_startup_errors', 1);
 error_reporting(E_ALL);
 
+// 安全啟動 Session（避免重複啟動產生警告）
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
@@ -26,6 +28,7 @@ try {
     die("資料庫連線失敗: " . $e->getMessage());
 }
 
+// 登入狀態檢查函式
 function checkLogin() {
     if (!isset($_SESSION['user_id'])) {
         header("Location: login.php");
